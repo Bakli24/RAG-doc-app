@@ -1,18 +1,36 @@
+.
+
 📄 RAG-Based Document Intelligence System
 
+
+
+
+
+
+
+
+
+
 🧠 Project Overview
+
 This project is a Retrieval-Augmented Generation (RAG) system designed to enable intelligent question answering over unstructured documents using Natural Language Processing (NLP), vector embeddings, and semantic search.
+
 It transforms static document repositories into an AI-powered knowledge retrieval system capable of context-aware, grounded responses.
 
 🎯 Problem Statement
+
 Traditional document search systems rely on keyword matching, which leads to:
+
 Poor contextual understanding
 Low relevance in long-form queries
 No natural language interaction
+
 This project solves these limitations using embedding-based semantic retrieval combined with LLM-based generation.
 
 🚀 Solution Architecture (RAG Pipeline)
+
 The system implements a full end-to-end ML pipeline:
+
 1. Document Ingestion
 Loads unstructured documents (text / PDF-ready structure)
 Preprocessing and cleaning of raw text data
@@ -30,7 +48,6 @@ Retrieves top-k most relevant chunks based on cosine similarity
 6. Response Generation (LLM Layer)
 Augments retrieved context into prompt
 Generates grounded, context-aware responses using LLM
-
 🧰 Tech Stack
 Backend & API
 Python
@@ -46,27 +63,36 @@ Tokenisation strategies for LLM compatibility
 Storage
 Vector storage for embeddings
 Optional PostgreSQL for metadata management
-
 📊 Key ML/AI Concepts Demonstrated
+
 This project demonstrates practical implementation of:
+
 🔍 Information Retrieval Systems
 🧠 Retrieval-Augmented Generation (RAG) architecture
 📐 Vector embeddings and semantic similarity
 📊 Approximate Nearest Neighbour (ANN) search
 🤖 Large Language Model (LLM) integration
 🧾 NLP preprocessing and text chunking strategies
-
 📁 Project Structure
 rag-doc-app/
 │
-├── app/               # Core application logic
-├── ingestion/         # Document loaders and preprocessing
-├── embeddings/        # Embedding generation pipeline
-├── retrieval/         # Vector search and ranking logic
-├── api/              # FastAPI endpoints
-├── models/           # Data models and schemas
-├── utils/            # Helper functions
-└── main.py           # Application entry point
+├── app/                         # Core application layer
+│   ├── main.py                 # FastAPI entry point (API routes)
+│   ├── rag_pipeline.py        # Core RAG pipeline (retrieval + generation logic)
+│
+├── data/                       # Document storage layer
+│   ├── raw/                   # Original uploaded documents
+│   ├── processed/            # Chunked and cleaned text data
+│
+├── vector_store/              # Embedding storage layer
+│   ├── faiss_index/          # FAISS vector index files
+│
+├── tests/                     # Unit and integration tests
+│   ├── test_rag.py           # RAG pipeline testing
+│
+├── requirements.txt           # Project dependencies
+├── .gitignore                 # Ignored files and folders
+├── README.md                  # Project documentation
 
 ⚙️ Setup Instructions
 1. Clone Repository
@@ -91,7 +117,6 @@ Multi-document conversational memory
 Fine-tuned domain-specific embeddings
 Scalable deployment with Docker + cloud infrastructure
 Frontend UI for interactive document Q&A
-
 🧩 Why This Project Matters (Recruiter View)
 
 This project demonstrates strong capability in:
@@ -107,7 +132,6 @@ Machine Learning Engineer
 Data Scientist (NLP / AI focus)
 AI Engineer
 Backend Engineer (AI-integrated systems)
-
 ⭐ Summary
 
 A production-style RAG-based AI system that bridges the gap between unstructured data and intelligent natural language interaction using modern ML and NLP techniques.
