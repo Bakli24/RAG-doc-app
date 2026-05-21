@@ -1,7 +1,7 @@
 from fastapi import FastAPI, UploadFile, File
 import os
 import shutil 
-from rag_pipeline import get_answer, ingest_pdf
+from app.rag_pipeline import get_answer, ingest_pdf
 
 app = FastAPI()
 UPLOAD_DIR = "uploads"
